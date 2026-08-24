@@ -89,7 +89,7 @@ class Moto extends Vehiculo {
 
     @Override
     public void mostrarDetalles() {
-        System.out.println("Moto -> Modelo: " + modelo + " | Anio: " + anio + " | Tiene Sidecar: " + (tieneSidecar ? "Si" : "No") + " | Velocidad: " + velocidad + " km/h");
+        System.out.println("Mbgit oto -> Modelo: " + modelo + " | Anio: " + anio + " | Tiene Sidecar: " + (tieneSidecar ? "Si" : "No") + " | Velocidad: " + velocidad + " km/h");
     }
 }
 
@@ -108,7 +108,7 @@ class Camion extends Vehiculo {
         if (peso <= cargaMaxima) {
             System.out.println("Cargando " + peso + " toneladas en " + modelo);
         } else {
-            System.out.println("Exceso de peso para el camion " + modelo + ". Maximo permitido: " + cargaMaxima + " toneladas.");
+            System.out.println("Exceso de peso npara el camion " + modelo + ". Maximo permitido: " + cargaMaxima + " toneladas.");
         }
     }
 
@@ -118,9 +118,10 @@ class Camion extends Vehiculo {
     }
 }
 
-// ==========================================
+// ======================================
 // CLASE PRINCIPAL (Coincide con el nombre del proyecto en NetBeans)
-// ==========================================
+// 
+//==========================================
 public class VEHICULOS {
 
     public static void main(String[] args) {
