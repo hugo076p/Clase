@@ -3,17 +3,15 @@ class Vehiculo {
     protected int anio;
     protected double velocidad;
 
-    public Vehiculo(String modelo, int anio) {
+   public Vehiculo(String modelo, int anio) {
         this.modelo = modelo;
         this.anio = anio;
         this.velocidad = 0.0;
     }
-
     public void acelerar() {
         this.velocidad += 10.0;
         System.out.println(modelo + " acelero. Velocidad actual: " + velocidad + " km/h");
     }
-
     public void frenar() {
         this.velocidad = Math.max(0.0, this.velocidad - 10.0);
         System.out.println(modelo + " freno. Velocidad actual: " + velocidad + " km/h");
@@ -22,7 +20,6 @@ class Vehiculo {
     public String obtenerModelo() {
         return modelo;
     }
-
     public void mostrarDetalles() {
         System.out.println("Modelo: " + modelo + " | Anio: " + anio + " | Velocidad: " + velocidad + " km/h");
     }

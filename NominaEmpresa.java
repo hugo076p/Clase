@@ -17,7 +17,6 @@ public class NominaEmpresa {
                 "10112",
                 1200.0
         );
-
         nomina[2] = new Obrero(
                 "Sara Vera",
                 "10113",
