@@ -1,0 +1,68 @@
+@startuml
+
+skinparam classAttributeIconSize 0
+
+abstract class Empleado {
+
+    # nombre : String
+    # cedula : String
+    # sueldoBase : double
+    # id : int
+
+    {static} - totalEmpleados : int
+    {static} - proximoId : int
+
+    + Empleado(nombre : String, cedula : String, sueldoBase : double)
+
+    + getId() : int
+    + getNombre() : String
+    + getCedula() : String
+    + getSueldoBase() : double
+
+    {abstract} + calcularSueldo() : double
+    {abstract} + obtenerDetalles() : String
+
+    {static} + obtenerTotalEmpleados() : int
+    {static} + mostrarEstadisticas() : void
+}
+
+class Obrero {
+
+    + Obrero(nombre : String, cedula : String, sueldoBase : double)
+
+    + calcularSueldo() : double
+    + obtenerDetalles() : String
+}
+
+class Supervisor {
+
+    {static} - BONIFICACION : double
+
+    + Supervisor(nombre : String, cedula : String, sueldoBase : double)
+
+    + calcularSueldo() : double
+    + obtenerDetalles() : String
+}
+
+class Gerente {
+
+    {static} - BONIFICACION : double
+
+    + Gerente(nombre : String, cedula : String, sueldoBase : double)
+
+    + calcularSueldo() : double
+    + obtenerDetalles() : String
+}
+
+class NominaEmpresa {
+
+    {static} + main(args : String[]) : void
+}
+
+Empleado <|-- Obrero
+Empleado <|-- Supervisor
+Empleado <|-- Gerente
+
+NominaEmpresa --> Empleado : utiliza
+
+@enduml
